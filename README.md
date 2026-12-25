@@ -1,2 +1,5 @@
-# textpouch-docs.github.io
-textpouch.com documentation and reference guides
+# TextPouch Technical Notes
+
+Static companion documentation, benchmarks, and usage guides for [textpouch.com](https://textpouch.com/).
+
+Published at https://textpouch-docs.github.io/.
